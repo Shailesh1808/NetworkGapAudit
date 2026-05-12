@@ -1,0 +1,68 @@
+# Environment variables — never commit real keys
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Next.js build output
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Personal data — LinkedIn exports contain real PII; keep local only
+LinkedIn_data/
+
+# Claude Code local settings (project-specific permissions, not portable)
+.claude/settings.local.json
+
+# Security scan / audit outputs
+*.xml
+*.nessus
+*.nmap
+*.gnmap
+scan_results/
+audit_results/
+reports/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# CSV dumps that may contain PII or scan data
+scan_*.csv
+audit_*.csv
+results_*.csv
+export_*.csv
+
+# Credentials and key material
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*.secret
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~

@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #e4e4e7;
+  }
+
+  /* Tabular numbers for all stat figures */
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+@layer components {
+  /* Shared card surface */
+  .card {
+    @apply bg-[#111111] border border-[#1f1f1f] rounded-lg;
+  }
+
+  /* Section label */
+  .label {
+    @apply text-xs font-medium tracking-widest uppercase text-zinc-500;
+  }
+
+  /* Severity left-border variants */
+  .severity-critical { @apply border-l-2 border-l-red-500; }
+  .severity-high     { @apply border-l-2 border-l-orange-500; }
+  .severity-medium   { @apply border-l-2 border-l-yellow-500; }
+  .severity-low      { @apply border-l-2 border-l-blue-500; }
+}
+
+/* Thin scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
+
+::selection { background: rgba(59,130,246,0.25); }
